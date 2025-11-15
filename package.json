@@ -1,0 +1,14 @@
+{
+  "name": "ecommerce-frontend",
+  "version": "1.0.0",
+  "description": "Advanced E-commerce Frontend (Grid, Flexbox, Cart, Parcel)",
+  "scripts": {
+    "start": "parcel index.html --open",
+    "build": "parcel build index.html --public-url ./"
+  },
+  "devDependencies": {
+    "parcel": "^2.9.0"
+  },
+  "author": "You",
+  "license": "MIT"
+}
